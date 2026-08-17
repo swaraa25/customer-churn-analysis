@@ -158,19 +158,19 @@ Based on the analysis:
 
 ### Executive Overview
 
-![Executive Overview](dashboard/screenshots/executive_overview.png)
+![Executive Overview](dashboard/executive_overview.png)
 
 ### Customer Retention
 
-![Customer Retention](dashboard/screenshots/customer_retention.png)
+![Customer Retention](dashboard/customer_retention.png)
 
 ### Revenue Analysis
 
-![Revenue Analysis](dashboard/screenshots/revenue_analysis.png)
+![Revenue Analysis](dashboard/revenue_analysis.png)
 
 ### Churn Reasons & Geography
 
-![Churn Reasons & Geography](dashboard/screenshots/churn_reasons.png)
+![Churn Reasons & Geography](dashboard/churn_reasons.png)
 
 ---
 
